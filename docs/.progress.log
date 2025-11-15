@@ -1,0 +1,797 @@
+[
+  {
+    "file": "README.md",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:32.829224"
+  },
+  {
+    "file": "TERMS_OF_USE.md",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:32.830588"
+  },
+  {
+    "file": ".env.template",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:32.831799"
+  },
+  {
+    "file": ".dockerignore",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:32.833999"
+  },
+  {
+    "file": ".repo_doc_generator.py",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:32.840106"
+  },
+  {
+    "file": "docker-compose.yml",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:32.841379"
+  },
+  {
+    "file": ".gitignore",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:32.842878"
+  },
+  {
+    "file": "GOVERNANCE.md",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:32.844823"
+  },
+  {
+    "file": "tox.ini",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:32.845966"
+  },
+  {
+    "file": "Makefile",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:32.847302"
+  },
+  {
+    "file": "pyproject.toml",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:32.848553"
+  },
+  {
+    "file": "Acknowledgements.md",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:32.849529"
+  },
+  {
+    "file": "citation.cff",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:32.850639"
+  },
+  {
+    "file": "DISCLAIMER.md",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:32.851977"
+  },
+  {
+    "file": "sweep.yaml",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:32.853168"
+  },
+  {
+    "file": ".readthedocs.yaml",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:32.854413"
+  },
+  {
+    "file": "ROADMAP.md",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:32.855633"
+  },
+  {
+    "file": ".pre-commit-config.yaml",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:32.856771"
+  },
+  {
+    "file": "LICENSE",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:32.858089"
+  },
+  {
+    "file": "WINDOWS_README.md",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:32.859521"
+  },
+  {
+    "file": "MANIFEST.in",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:32.860539"
+  },
+  {
+    "file": "gpt_engineer/__init__.py",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:32.861863"
+  },
+  {
+    "file": "gpt_engineer/tools/custom_steps.py",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:32.864017"
+  },
+  {
+    "file": "gpt_engineer/tools/supported_languages.py",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:32.865414"
+  },
+  {
+    "file": "gpt_engineer/tools/__init__.py",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:32.866704"
+  },
+  {
+    "file": "gpt_engineer/core/base_execution_env.py",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:32.868335"
+  },
+  {
+    "file": "gpt_engineer/core/diff.py",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:32.871197"
+  },
+  {
+    "file": "gpt_engineer/core/base_agent.py",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:32.872485"
+  },
+  {
+    "file": "gpt_engineer/core/base_memory.py",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:32.873818"
+  },
+  {
+    "file": "gpt_engineer/core/token_usage.py",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:32.876368"
+  },
+  {
+    "file": "gpt_engineer/core/project_config.py",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:32.878666"
+  },
+  {
+    "file": "gpt_engineer/core/version_manager.py",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:32.880204"
+  },
+  {
+    "file": "gpt_engineer/core/prompt.py",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:32.881920"
+  },
+  {
+    "file": "gpt_engineer/core/git.py",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:32.883442"
+  },
+  {
+    "file": "gpt_engineer/core/preprompts_holder.py",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:32.885055"
+  },
+  {
+    "file": "gpt_engineer/core/ai.py",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:32.887516"
+  },
+  {
+    "file": "gpt_engineer/core/__init__.py",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:32.888944"
+  },
+  {
+    "file": "gpt_engineer/core/chat_to_files.py",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:32.891032"
+  },
+  {
+    "file": "gpt_engineer/core/files_dict.py",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:32.892718"
+  },
+  {
+    "file": "gpt_engineer/core/linting.py",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:32.894355"
+  },
+  {
+    "file": "gpt_engineer/core/default/simple_agent.py",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:32.896201"
+  },
+  {
+    "file": "gpt_engineer/core/default/steps.py",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:32.899420"
+  },
+  {
+    "file": "gpt_engineer/core/default/file_store.py",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:32.901032"
+  },
+  {
+    "file": "gpt_engineer/core/default/paths.py",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:32.902699"
+  },
+  {
+    "file": "gpt_engineer/core/default/disk_execution_env.py",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:32.904424"
+  },
+  {
+    "file": "gpt_engineer/core/default/constants.py",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:32.905923"
+  },
+  {
+    "file": "gpt_engineer/core/default/__init__.py",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:32.907133"
+  },
+  {
+    "file": "gpt_engineer/core/default/disk_memory.py",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:32.909752"
+  },
+  {
+    "file": "gpt_engineer/applications/__init__.py",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:32.910895"
+  },
+  {
+    "file": "gpt_engineer/applications/cli/collect.py",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:32.913120"
+  },
+  {
+    "file": "gpt_engineer/applications/cli/main.py",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:32.916277"
+  },
+  {
+    "file": "gpt_engineer/applications/cli/cli_agent.py",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:32.918591"
+  },
+  {
+    "file": "gpt_engineer/applications/cli/file_selector.py",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:32.923276"
+  },
+  {
+    "file": "gpt_engineer/applications/cli/learning.py",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:32.926007"
+  },
+  {
+    "file": "gpt_engineer/applications/cli/__init__.py",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:32.927478"
+  },
+  {
+    "file": "gpt_engineer/benchmark/__main__.py",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:32.929176"
+  },
+  {
+    "file": "gpt_engineer/benchmark/default_bench_config.toml",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:32.930765"
+  },
+  {
+    "file": "gpt_engineer/benchmark/types.py",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:32.932589"
+  },
+  {
+    "file": "gpt_engineer/benchmark/bench_config.py",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:32.934601"
+  },
+  {
+    "file": "gpt_engineer/benchmark/__init__.py",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:32.935855"
+  },
+  {
+    "file": "gpt_engineer/benchmark/run.py",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:32.937663"
+  },
+  {
+    "file": "gpt_engineer/benchmark/benchmarks/load.py",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:32.939657"
+  },
+  {
+    "file": "gpt_engineer/benchmark/benchmarks/gptme/load.py",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:32.942003"
+  },
+  {
+    "file": "gpt_engineer/benchmark/benchmarks/mbpp/problem.py",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:32.943681"
+  },
+  {
+    "file": "gpt_engineer/benchmark/benchmarks/mbpp/load.py",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:32.945798"
+  },
+  {
+    "file": "gpt_engineer/benchmark/benchmarks/mbpp/problems.py",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:32.947247"
+  },
+  {
+    "file": "gpt_engineer/benchmark/benchmarks/apps/problem.py",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:32.948669"
+  },
+  {
+    "file": "gpt_engineer/benchmark/benchmarks/apps/load.py",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:32.950583"
+  },
+  {
+    "file": "gpt_engineer/benchmark/benchmarks/apps/problems.py",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:32.952185"
+  },
+  {
+    "file": "gpt_engineer/preprompts/roadmap",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:32.953344"
+  },
+  {
+    "file": "gpt_engineer/preprompts/entrypoint",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:32.954467"
+  },
+  {
+    "file": "gpt_engineer/preprompts/file_format",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:32.955564"
+  },
+  {
+    "file": "gpt_engineer/preprompts/clarify",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:32.957013"
+  },
+  {
+    "file": "gpt_engineer/preprompts/file_format_diff",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:32.958657"
+  },
+  {
+    "file": "gpt_engineer/preprompts/improve",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:32.960005"
+  },
+  {
+    "file": "gpt_engineer/preprompts/philosophy",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:32.961458"
+  },
+  {
+    "file": "gpt_engineer/preprompts/generate",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:32.963090"
+  },
+  {
+    "file": "gpt_engineer/preprompts/file_format_fix",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:32.964341"
+  },
+  {
+    "file": "docker/Dockerfile",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:32.965631"
+  },
+  {
+    "file": "docker/README.md",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:32.966903"
+  },
+  {
+    "file": "docker/entrypoint.sh",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:32.968229"
+  },
+  {
+    "file": "projects/example-vision/navigation.html",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:32.969806"
+  },
+  {
+    "file": "projects/example-vision/prompt",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:32.971102"
+  },
+  {
+    "file": "projects/example/prompt",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:32.972232"
+  },
+  {
+    "file": "projects/example-improve/model.py",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:32.973565"
+  },
+  {
+    "file": "projects/example-improve/README.md",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:32.974852"
+  },
+  {
+    "file": "projects/example-improve/view.py",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:32.976281"
+  },
+  {
+    "file": "projects/example-improve/prompt",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:32.977533"
+  },
+  {
+    "file": "projects/example-improve/main.py",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:32.979009"
+  },
+  {
+    "file": "projects/example-improve/run.sh",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:32.980287"
+  },
+  {
+    "file": "projects/example-improve/requirements.txt",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:32.981492"
+  },
+  {
+    "file": "projects/example-improve/controller.py",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:32.982744"
+  },
+  {
+    "file": ".github/FUNDING.yml",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:32.983937"
+  },
+  {
+    "file": ".github/CONTRIBUTING.md",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:32.985838"
+  },
+  {
+    "file": ".github/CODEOWNERS",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:32.987202"
+  },
+  {
+    "file": ".github/CODE_OF_CONDUCT.md",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:32.988823"
+  },
+  {
+    "file": ".github/ISSUE_TEMPLATE/feature-request.md",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:32.990160"
+  },
+  {
+    "file": ".github/ISSUE_TEMPLATE/documentation-clarification.md",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:32.991506"
+  },
+  {
+    "file": ".github/ISSUE_TEMPLATE/bug-report.md",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:32.992832"
+  },
+  {
+    "file": ".github/workflows/ci.yaml",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:32.994080"
+  },
+  {
+    "file": ".github/workflows/pre-commit.yaml",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:32.995289"
+  },
+  {
+    "file": ".github/workflows/automation.yml",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:32.996864"
+  },
+  {
+    "file": ".github/workflows/release.yaml",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:32.998170"
+  },
+  {
+    "file": ".github/PULL_REQUEST_TEMPLATE/PULL_REQUEST_TEMPLATE.md",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:32.999463"
+  },
+  {
+    "file": "scripts/print_chat.py",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:33.000773"
+  },
+  {
+    "file": "scripts/test_api.py",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:33.002055"
+  },
+  {
+    "file": "scripts/legacy_benchmark.py",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:33.005008"
+  },
+  {
+    "file": "scripts/clean_benchmarks.py",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:33.006575"
+  },
+  {
+    "file": "tests/ai_cache.json",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:33.016457"
+  },
+  {
+    "file": "tests/mock_ai.py",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:33.017714"
+  },
+  {
+    "file": "tests/test_project_config.py",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:33.019334"
+  },
+  {
+    "file": "tests/test_install.py",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:33.020691"
+  },
+  {
+    "file": "tests/__init__.py",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:33.021912"
+  },
+  {
+    "file": "tests/tools/example_snake_files.py",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:33.027256"
+  },
+  {
+    "file": "tests/core/test_file_selector_enhancements.py",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:33.029286"
+  },
+  {
+    "file": "tests/core/test_chat_to_files.py",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:33.031570"
+  },
+  {
+    "file": "tests/core/test_ai.py",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:33.033106"
+  },
+  {
+    "file": "tests/core/test_git.py",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:33.035211"
+  },
+  {
+    "file": "tests/core/test_salvage_correct_hunks.py",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:33.037135"
+  },
+  {
+    "file": "tests/core/__init__.py",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:33.038409"
+  },
+  {
+    "file": "tests/core/test_token_usage.py",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:33.040045"
+  },
+  {
+    "file": "tests/core/default/test_simple_agent.py",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:33.041649"
+  },
+  {
+    "file": "tests/core/default/test_disk_file_repository.py",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:33.043460"
+  },
+  {
+    "file": "tests/core/default/test_disk_execution_env.py",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:33.045050"
+  },
+  {
+    "file": "tests/core/default/test_steps.py",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:33.047496"
+  },
+  {
+    "file": "tests/core/default/__init__.py",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:33.048667"
+  },
+  {
+    "file": "tests/core/improve_function_test_cases/theo_case_chat",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:33.050184"
+  },
+  {
+    "file": "tests/core/improve_function_test_cases/zbf_yml_missing_code",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:33.051546"
+  },
+  {
+    "file": "tests/core/improve_function_test_cases/temperature_converter_code",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:33.052955"
+  },
+  {
+    "file": "tests/core/improve_function_test_cases/simple_calculator_chat",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:33.054348"
+  },
+  {
+    "file": "tests/core/improve_function_test_cases/simple_calculator_code",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:33.055867"
+  },
+  {
+    "file": "tests/core/improve_function_test_cases/create_two_new_files_chat",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:33.057711"
+  },
+  {
+    "file": "tests/core/improve_function_test_cases/vgvishesh_example_chat",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:33.059196"
+  },
+  {
+    "file": "tests/core/improve_function_test_cases/vgvishesh_example_2_code",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:33.060542"
+  },
+  {
+    "file": "tests/core/improve_function_test_cases/apps_benchmark_6_chat",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:33.061886"
+  },
+  {
+    "file": "tests/core/improve_function_test_cases/controller_chat",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:33.063531"
+  },
+  {
+    "file": "tests/core/improve_function_test_cases/create_two_new_files_code",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:33.064983"
+  },
+  {
+    "file": "tests/core/improve_function_test_cases/corrected_diff_from_missing_lines",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:33.066391"
+  },
+  {
+    "file": "tests/core/improve_function_test_cases/vgvishesh_example_code",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:33.067675"
+  },
+  {
+    "file": "tests/core/improve_function_test_cases/wheaties_example_code",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:33.071412"
+  },
+  {
+    "file": "tests/core/improve_function_test_cases/task_master_chat",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:33.072875"
+  },
+  {
+    "file": "tests/core/improve_function_test_cases/zbf_yml_missing_chat",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:33.074270"
+  },
+  {
+    "file": "tests/core/improve_function_test_cases/task_master_code",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:33.075658"
+  },
+  {
+    "file": "tests/core/improve_function_test_cases/apps_benchmark_6_code",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:33.077020"
+  },
+  {
+    "file": "tests/core/improve_function_test_cases/apps_benchmark_6_v2_code",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:33.078344"
+  },
+  {
+    "file": "tests/core/improve_function_test_cases/apps_benchmark_6_v2_chat",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:33.079795"
+  },
+  {
+    "file": "tests/core/improve_function_test_cases/wheaties_example_chat",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:33.081449"
+  },
+  {
+    "file": "tests/core/improve_function_test_cases/vgvishesh_example_2_chat",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:33.082919"
+  },
+  {
+    "file": "tests/core/improve_function_test_cases/temperature_converter_chat",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:33.084387"
+  },
+  {
+    "file": "tests/core/improve_function_test_cases/theo_case_code",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:33.085997"
+  },
+  {
+    "file": "tests/core/improve_function_test_cases/controller_code",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:33.087311"
+  },
+  {
+    "file": "tests/applications/__init__.py",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:33.088698"
+  },
+  {
+    "file": "tests/applications/cli/test_learning.py",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:33.090327"
+  },
+  {
+    "file": "tests/applications/cli/test_collection_consent.py",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:33.091892"
+  },
+  {
+    "file": "tests/applications/cli/test_main.py",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:33.094641"
+  },
+  {
+    "file": "tests/applications/cli/test_cli_agent.py",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:33.096565"
+  },
+  {
+    "file": "tests/applications/cli/test_collect.py",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:33.097915"
+  },
+  {
+    "file": "tests/applications/cli/__init__.py",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:33.099404"
+  },
+  {
+    "file": "tests/benchmark/test_BenchConfig.py",
+    "status": "success",
+    "timestamp": "2025-11-15T12:47:33.100949"
+  }
+]
